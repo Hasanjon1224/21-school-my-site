@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasanxon.dev — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+    <div class="container navbar-inner">
+      <a href="#home" class="brand">Hasanxon.dev</a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="https://github.com/Hasanjon1224" target="_blank" rel="noopener noreferrer" class="btn-gradient nav-cta-desktop">
+        GitHub ↗
+      </a>
+
+      <label for="menu-toggle" class="mobile-menu-btn" aria-label="Menyuni ochish">
+        <span class="icon-open">☰</span>
+        <span class="icon-close">✕</span>
+      </label>
+    </div>
+
+    <!-- Telefon uchun ochiladigan menyu -->
+    <nav class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#blog" class="mobile-link">Blog</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="https://github.com/Hasanjon1224" target="_blank" rel="noopener noreferrer" class="btn-gradient mobile-github-btn">
+        GitHub ↗
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-greeting">HELLO, I'M <span class="gradient-text">HASANXON</span> 👋</p>
+          <h1 class="hero-title">Frontend Developer who builds modern web experiences</h1>
+          <p class="hero-desc">
+            Specializing in crafting exceptional user interfaces and scalable web applications using pure HTML5 and CSS3. Passionate about performance, accessibility, and modern design principles.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-gradient">View My Projects</a>
+            <a href="#blog" class="btn-outline">Read My Blog</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-grid-bg" aria-hidden="true"></div>
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="profile-card">
+            <div class="profile-top">
+              <div class="avatar-ring">
+                <img src="/images.jpeg" alt="Hasanxon avatar" />
+              </div>
+              <div class="role-badges">
+                <span class="role-pill">Frontend Developer</span>
+                <span class="role-pill">HTML &amp; CSS Specialist</span>
+                <span class="role-pill">UI/UX Focused</span>
+              </div>
+            </div>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              Available for work
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-bar">
+          <div class="stat-item">
+            <div class="stat-num">50+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">10+</div>
+            <div class="stat-label">Technologies Mastered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">30+</div>
+            <div class="stat-label">Articles Published</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <p class="about-text">
+            I'm a dedicated Frontend Developer based in Tashkent. I love turning complex problems into simple, beautiful, and intuitive designs using semantic HTML and modern CSS. My mission is to build digital products that people love to use.
+          </p>
+
+          <div class="stack-cards">
+            <div class="stack-card active">
+              <div>
+                <h3>HTML5 &amp; CSS3</h3>
+                <p>Semantic markup, Flexbox, CSS Grid, and responsive layouts without heavy frameworks.</p>
+              </div>
+              <div class="stack-footer">
+                <span class="stack-badge-icon">&lt;/&gt;</span>
+                <span>→</span>
+              </div>
+            </div>
+
+            <div class="stack-card">
+              <div>
+                <h3>Responsive UI</h3>
+                <p>Mobile-first layouts, CSS media queries, and fluid typography for every screen size.</p>
+              </div>
+              <div class="stack-footer">
+                <span class="stack-badge-icon">UI</span>
+                <span>→</span>
+              </div>
+            </div>
+
+            <div class="stack-card">
+              <div>
+                <h3>CSS Architecture</h3>
+                <p>Custom properties, glassmorphism, smooth transitions, and clean component styling.</p>
+              </div>
+              <div class="stack-footer">
+                <span class="stack-badge-icon">CSS</span>
+                <span>→</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-thumb-wrap">
+              <img src="/d6546945dac36f8e52c7498462c2a0a8.webp" alt="E-commerce Platform Redesign" />
+            </div>
+            <h3 class="project-title">E-commerce Platform Redesign</h3>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS Grid</span>
+              <span class="tech-tag">Flexbox</span>
+              <span class="tech-tag">Responsive</span>
+            </div>
+            <div class="project-links">
+              <a href="#projects" class="project-link">Live Demo ↗</a>
+              <a href="https://github.com/Hasanjon1224" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb-wrap">
+              <img src="/dashboard.webp" alt="Project Management Dashboard" />
+            </div>
+            <h3 class="project-title">Project Management Dashboard</h3>
+            <div class="tech-tags">
+              <span class="tech-tag">Semantic HTML</span>
+              <span class="tech-tag">CSS Variables</span>
+              <span class="tech-tag">UI Design</span>
+              <span class="tech-tag">Mobile-First</span>
+            </div>
+            <div class="project-links">
+              <a href="#projects" class="project-link">Live Demo ↗</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repo ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h2 class="section-title">Blog</h2>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-cover">
+           
+            </div>
+            <h3 class="blog-title">Mastering CSS Grid &amp; Flexbox for Modern Layouts</h3>
+            <span class="blog-date">Nov 15, 2023</span>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-cover">
+              <img src="" alt="">
+            </div>
+            <h3 class="blog-title">Glassmorphism &amp; Soft Gradients in Pure CSS</h3>
+            <span class="blog-date">Oct 28, 2023</span>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-cover"></div>
+            <h3 class="blog-title">Writing Clean, Accessible Semantic HTML5</h3>
+            <span class="blog-date">Sep 12, 2023</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Learning -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Currently Learning</h2>
+        <div class="learning-grid">
+          <div class="learning-item"><span class="learning-dot"></span>CSS Subgrid &amp; Container Queries</div>
+          <div class="learning-item"><span class="learning-dot"></span>Modern CSS Animations</div>
+          <div class="learning-item"><span class="learning-dot"></span>Web Accessibility (a11y)</div>
+          <div class="learning-item"><span class="learning-dot"></span>Core Web Vitals Optimization</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section id="contact" class="cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Let's build something great together</h2>
+          <a href="mailto:hello@hasanxon.dev" class="btn-white">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+      <div>© 2026 Hasanxon.dev. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
